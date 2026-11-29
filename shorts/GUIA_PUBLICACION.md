@@ -86,3 +86,22 @@ Descripción común para todos (añade al final de cada una):
 4. **No compres suscriptores ni views:** YouTube los detecta, los borra y puede cerrarte el canal.
 5. Mira en YouTube Studio qué video retiene más (el % de "visto vs. deslizado") y pídeme más de ese estilo.
 6. Para llegar a **1000 suscriptores**, lo normal es necesitar de 50 a 150 Shorts con constancia. Pídeme más tandas cuando quieras.
+
+## 5. Créditos de las fotos (OBLIGATORIO: pégalo al final de la descripción de cada video)
+
+**Video 01:**
+> Foto: Antoine Dellenbach from Paris, France — CC BY-SA 2.0 — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Neymar_Jr_presentation_-_Press_conference_for_PSG_001_(cropped).jpg)
+
+**Video 02:**
+> Foto: Darz Mol — CC BY-SA 2.5 es — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lionel_Messi_goal_19abr2007.jpg)
+
+**Video 03:**
+> Foto: Qwl — Public domain — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hakan_%C5%9F%C3%BCk%C3%BCr.jpg)
+> Foto: Vulkahn at German Wikipedia — CC BY-SA 3.0 — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Hakan.jpg)
+
+**Video 04:**
+> Foto: Darz Mol — CC BY-SA 2.5 es — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Lionel_Messi_goal_19abr2007.jpg)
+> Foto: Autor desconocido — Public domain — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Gerd_M%C3%BCller_c1973_(cropped).jpg)
+
+**Video 05:**
+> Foto: Анна Нэсси — CC BY-SA 3.0 — Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_2018.jpg)
